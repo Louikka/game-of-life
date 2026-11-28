@@ -1,11 +1,10 @@
 #include <stdlib.h>
-#include <stdio.h>
 #include <stdint.h>
 
 #include <SDL3/SDL.h>
 #include <SDL3_ttf/SDL_ttf.h>
 
-#include "lib/timer.h"
+#include "timer.h"
 #include "game_grid.h"
 #include "game_state.h"
 #include "text.h"
